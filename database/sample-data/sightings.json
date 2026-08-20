@@ -1,0 +1,31 @@
+[
+  {
+    "sighting_id": "SG-58021",
+    "source": "public",
+    "is_anonymous": true,
+    "media": [{ "type": "image", "path": "sightings/SG-58021/upload-01.jpg", "mime_type": "image/jpeg", "size_bytes": 482100, "sha256": "sample-sha256-sighting-01", "uploaded_at": "2024-05-13T10:34:00Z" }],
+    "location": { "type": "Point", "coordinates": [-122.6837, 45.5254], "address": "Pearl District camera 04", "city": "Portland" },
+    "description": "Person resembling the public case reference walking north near the station.",
+    "detected_faces": [{ "face_id": "face-SG-58021-01", "frame_reference": "image-01", "bounding_box": { "x": 0.33, "y": 0.18, "width": 0.28, "height": 0.42 }, "embedding_id": "emb-face-SG-58021-01", "processed_at": "2024-05-13T10:34:08Z" }],
+    "possible_match_ids": ["MT-1044"],
+    "status": "processed",
+    "captured_at": "2024-05-13T10:32:00Z",
+    "created_at": "2024-05-13T10:34:00Z",
+    "updated_at": "2024-05-13T10:35:00Z"
+  },
+  {
+    "sighting_id": "SG-58018",
+    "source": "cctv",
+    "submitted_by_officer_id": "OFF-04821",
+    "is_anonymous": false,
+    "media": [{ "type": "video", "path": "sightings/SG-58018/camera-04.mp4", "mime_type": "video/mp4", "size_bytes": 18240120, "sha256": "sample-sha256-cctv-01", "duration_seconds": 42, "uploaded_at": "2024-05-13T09:55:00Z" }],
+    "location": { "type": "Point", "coordinates": [-122.6837, 45.5254], "address": "Camera 04", "city": "Portland" },
+    "description": "Short clip from the downtown camera review queue.",
+    "detected_faces": [],
+    "possible_match_ids": [],
+    "status": "processing",
+    "captured_at": "2024-05-13T09:40:00Z",
+    "created_at": "2024-05-13T09:55:00Z",
+    "updated_at": "2024-05-13T09:55:00Z"
+  }
+]

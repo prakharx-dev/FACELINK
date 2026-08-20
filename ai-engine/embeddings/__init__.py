@@ -1,0 +1,2 @@
+"""Face embedding model adapters."""
+

@@ -1,0 +1,24 @@
+# Local secrets and environment files
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Runtime uploads and generated vector indexes
+storage/uploads/
+ai-engine/storage/*
+!ai-engine/storage/.gitkeep
+
+# Downloaded AI model weights are deployment assets, not source files
+ai-engine/models/*
+!ai-engine/models/.gitkeep

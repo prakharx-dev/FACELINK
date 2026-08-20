@@ -1,0 +1,23 @@
+[
+  {
+    "notification_id": "NT-90001",
+    "officer_id": "OFF-04821",
+    "type": "match",
+    "title": "New AI match detected",
+    "message": "Maya Chen has a 96% similarity match from Pearl District camera 04.",
+    "entity": { "type": "match", "id": "MT-1044" },
+    "is_read": false,
+    "created_at": "2024-05-13T10:36:00Z"
+  },
+  {
+    "notification_id": "NT-90002",
+    "officer_id": "OFF-04821",
+    "type": "sighting",
+    "title": "Sighting report received",
+    "message": "A new anonymous public report was received in Portland.",
+    "entity": { "type": "sighting", "id": "SG-58021" },
+    "is_read": true,
+    "read_at": "2024-05-13T10:38:00Z",
+    "created_at": "2024-05-13T10:34:00Z"
+  }
+]

@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+storage/*
+!storage/.gitkeep
+models/*
+!models/.gitkeep

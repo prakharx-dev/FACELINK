@@ -1,0 +1,2 @@
+"""Live surveillance adapters."""
+

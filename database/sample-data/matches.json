@@ -1,0 +1,14 @@
+[
+  {
+    "match_id": "MT-1044",
+    "case_id": "FL-24081",
+    "sighting_id": "SG-58021",
+    "face_id": "face-SG-58021-01",
+    "similarity_score": 0.96,
+    "confidence": 96,
+    "model": { "face_detector": "MediaPipe", "embedding_model": "ArcFace", "vector_index": "FAISS", "version": "facelink-2024.05" },
+    "verification_status": "new",
+    "created_at": "2024-05-13T10:35:00Z",
+    "updated_at": "2024-05-13T10:35:00Z"
+  }
+]

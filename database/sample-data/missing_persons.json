@@ -1,0 +1,30 @@
+[
+  {
+    "case_id": "FL-24081",
+    "person": { "first_name": "Maya", "last_name": "Chen", "date_of_birth": "2008-09-14T00:00:00Z", "gender": "female", "height_cm": 163, "eye_color": "brown", "hair_color": "black", "identifying_features": "Small crescent-shaped scar above left eyebrow." },
+    "guardian": { "name": "Lina Chen", "relationship": "mother", "phone": "+1-503-555-0124", "email": "lina.chen@example.org" },
+    "last_seen": { "at": "2024-05-12T14:20:00Z", "description": "Last seen leaving school wearing a navy hoodie and white sneakers.", "location": { "type": "Point", "coordinates": [-122.6982, 45.5312], "address": "NW 23rd Avenue", "city": "Portland", "country": "US" } },
+    "medical": { "conditions": [], "medications": [], "notes": "No known urgent medical conditions." },
+    "reference_images": [{ "path": "missing-persons/FL-24081/reference-01.jpg", "mime_type": "image/jpeg", "sha256": "sample-sha256-maya-01", "uploaded_at": "2024-05-12T15:00:00Z", "embedding_id": "emb-FL-24081-01" }],
+    "embedding_id": "emb-FL-24081-current",
+    "status": "active",
+    "priority": "critical",
+    "assigned_officer_id": "OFF-04821",
+    "created_at": "2024-05-12T14:45:00Z",
+    "updated_at": "2024-05-13T10:42:00Z"
+  },
+  {
+    "case_id": "FL-24079",
+    "person": { "first_name": "Daniel", "last_name": "Brooks", "date_of_birth": "1982-03-22T00:00:00Z", "gender": "male", "height_cm": 178, "eye_color": "blue", "hair_color": "brown", "identifying_features": "Sleeve tattoo on right forearm." },
+    "guardian": { "name": "Avery Brooks", "relationship": "sibling", "phone": "+1-512-555-0102" },
+    "last_seen": { "at": "2024-05-10T19:05:00Z", "description": "Last seen near Austin Central Station.", "location": { "type": "Point", "coordinates": [-97.7431, 30.2672], "address": "Austin Central Station", "city": "Austin", "country": "US" } },
+    "medical": { "conditions": [], "medications": [], "notes": "" },
+    "reference_images": [{ "path": "missing-persons/FL-24079/reference-01.jpg", "mime_type": "image/jpeg", "sha256": "sample-sha256-daniel-01", "uploaded_at": "2024-05-10T21:00:00Z", "embedding_id": "emb-FL-24079-01" }],
+    "embedding_id": "emb-FL-24079-current",
+    "status": "active",
+    "priority": "high",
+    "assigned_officer_id": "OFF-04821",
+    "created_at": "2024-05-10T20:00:00Z",
+    "updated_at": "2024-05-13T09:20:00Z"
+  }
+]
